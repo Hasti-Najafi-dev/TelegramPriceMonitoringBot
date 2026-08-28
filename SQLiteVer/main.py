@@ -6,9 +6,9 @@ import threading
 import time
 import os
 import dotenv
-from SQLite import Sqlite
-from Keyboards import Keyboards
-from State import State
+from SQLiteVer.SQLite import Sqlite
+from SQLiteVer.Keyboards import Keyboards
+from SQLiteVer.State import State
 #%%
 dotenv.load_dotenv()
 

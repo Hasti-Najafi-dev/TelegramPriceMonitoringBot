@@ -9,7 +9,7 @@ class Sqlite:
         
     
     def _connection(self):
-        return sqlite3.Connection('./SQLite.ver/bot.db')
+        return sqlite3.Connection('bot.db')
     
     def _create_channelID_table(self):
         with self._connection() as connection:
@@ -245,4 +245,4 @@ class Sqlite:
     
 
         
-        
+db = Sqlite()

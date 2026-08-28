@@ -6,9 +6,9 @@ import threading
 import time
 import os
 import dotenv
-from ChannelsData import ChannelsData
-from UserState import UserState, State
-from Keyboards import Keyboards
+from telebotBasicVer.ChannelsData import ChannelsData
+from telebotBasicVer.UserState import UserState, State
+from telebotBasicVer.Keyboards import Keyboards
 #%%
 dotenv.load_dotenv()
 
